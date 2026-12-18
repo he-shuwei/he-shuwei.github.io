@@ -30,7 +30,9 @@ My research has been published in leading international conferences in artificia
 
 # 🔥 News
 <div class="news-scroll" markdown="1">
+- *2026.12* 🏆 My master's thesis was selected for the **2026 CIE Computer Society Master's Thesis Incentive Program (中国电子学会计算机分会硕士学位论文激励计划)** — one of only **2** master's theses selected nationwide ([Report](https://mp.weixin.qq.com/s/O9Sff6WC2DMjnH3EsruaBw)).
 - *2026.11* 🎉 Our paper **Janus-Talker** was accepted by **AAAI 2027**.
+- *2026.07* 💼 Joined **Baidu** as a full-time Researcher.
 - *2026.07* 🎉 Our paper **FacialTalker** was accepted by **ACM MM 2026**.
 - *2026.04* 🎉 Two papers (**MoE Adapter** and **CORD**) were accepted by **Findings of ACL 2026**.
 - *2026.02* 🚀 Open-sourced **Eureka-Audio**, a lightweight large audio understanding model. With only 1.7B parameters, it outperforms several significantly larger models. The preprint is now available on **arXiv** <img class="news-icon" src="/images/icon-arxiv.png" alt="arXiv">.
@@ -134,13 +136,15 @@ Rui Liu<sup>†</sup>, **Shuwei He**, Yifan Hu, Haizhou Li (<sup>†</sup> Corre
 
 # 🎖 Honors and Awards
 <div class="timeline" markdown="1">
+- *2026.12* [CIE Computer Society Master's Thesis Incentive Program (中国电子学会计算机分会硕士学位论文激励计划)](https://mp.weixin.qq.com/s/O9Sff6WC2DMjnH3EsruaBw), 2 selected nationwide
 - *2025.12* National Scholarship for Graduate Students (研究生国家奖学金)
 - *2025.12* Academic Scholarship for Graduate Students (研究生学业奖学金)
 - *2023.12* Academic Scholarship for Graduate Students (研究生学业奖学金)
 - *2021.12* National Scholarship for Undergraduate Students (本科生国家奖学金)
 </div>
 
-# 💻 Internships
+# 💻 Experience
 <div class="timeline" markdown="1">
+- *2026.07 - Present* Researcher, [Baidu](https://www.baidu.com/), Shenzhen, China.
 - *2025.02 - 2026.01* Algorithm Intern, [Baidu ERNIE Bot (文心一言)](https://yiyan.baidu.com/), China.
 </div>

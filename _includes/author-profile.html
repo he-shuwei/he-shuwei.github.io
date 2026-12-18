@@ -5,7 +5,7 @@
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
   <div class="author__avatar">
-    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
+    <img src="/{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}" width="175" height="175">
   </div>
 
   <div class="author__content">
@@ -41,7 +41,7 @@
     </ul>
     <div class="author__urls_sm">
       {% if author.uri %}
-        <a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i></a>
+        <a href="{{ author.uri }}" aria-label="Website" title="Website"><i class="fas fa-fw fa-link" aria-hidden="true"></i></a>
       {% endif %}
       {% for link in site.data.social_links %}
         {% assign value = author[link.key] %}
@@ -51,7 +51,7 @@
           {% else %}
             {% assign href = link.url_prefix | append: value %}
           {% endif %}
-          <a href="{{ href }}"><i class="{{ link.icon }}" aria-hidden="true"></i></a>
+          <a href="{{ href }}" aria-label="{{ link.label }}" title="{{ link.label }}"><i class="{{ link.icon }}" aria-hidden="true"></i></a>
         {% endif %}
       {% endfor %}
     </div>

@@ -3,7 +3,6 @@ permalink: /
 title: ""
 excerpt: ""
 author_profile: true
-math: true
 redirect_from:
   - /about/
   - /about.html
@@ -31,85 +30,106 @@ My research has been published in leading international conferences in artificia
 
 # 🔥 News
 <div class="news-scroll" markdown="1">
-- *2026.11*: &nbsp;🎉 Our paper **Janus-Talker** was accepted by **AAAI 2027**.
-- *2026.07*: &nbsp;🎉 Our paper **FacialTalker** was accepted by **ACM MM 2026**.
-- *2026.04*: &nbsp;🎉 Two papers (**MoE Adapter** and **CORD**) were accepted by **Findings of ACL 2026**.
-- *2026.02*: &nbsp;🚀 Open-sourced **Eureka-Audio**, a lightweight large audio understanding model. With only 1.7B parameters, it outperforms several significantly larger models. The preprint is now available on **arXiv** <img class="news-icon" src="images/icon-arxiv.png" alt="arXiv">.
-- *2026.01*: &nbsp;⭐ Participated in the core development of Baidu's **ERNIE 5.0 (文心一言)** <img class="news-icon" src="images/icon-ernie.png" alt="ERNIE"> and was listed as a contributor in the official technical report.
-- *2025.12*: &nbsp;🎊 Awarded the **National Scholarship (研究生国家奖学金)** during my master’s studies.
-- *2025.12*: &nbsp;🎊 Academic **Scholarship** during my master’s studies **(研究生学业奖学金)**.
-- *2025.08*: &nbsp;💼 Received an official offer from the **Baidu ERNIE Team (文心一言)** <img class="news-icon" src="images/icon-ernie.png" alt="ERNIE">.
-- *2025.02*: &nbsp;💼 Joined the **Baidu ERNIE Foundation Model Team (文心一言)** <img class="news-icon" src="images/icon-ernie.png" alt="ERNIE"> as a Large Model Algorithm Intern.
-- *2024.12*: &nbsp;🎉 Our paper **MS$^2$KU-VTTS** was accepted by **ICASSP 2025** <img class="news-icon" src="images/icon-icassp-2025.png" alt="ICASSP 2025">.
-- *2024.12*: &nbsp;🎉 Our paper **M$^2$SE-VTTS** was accepted by **AAAI 2025** <img class="news-icon" src="images/icon-aaai-2025.png" alt="AAAI 2025">.
-- *2023.12*: &nbsp;🎊 Academic **Scholarship** during my master’s studies **(研究生学业奖学金)**.
+- *2026.11* 🎉 Our paper **Janus-Talker** was accepted by **AAAI 2027**.
+- *2026.07* 🎉 Our paper **FacialTalker** was accepted by **ACM MM 2026**.
+- *2026.04* 🎉 Two papers (**MoE Adapter** and **CORD**) were accepted by **Findings of ACL 2026**.
+- *2026.02* 🚀 Open-sourced **Eureka-Audio**, a lightweight large audio understanding model. With only 1.7B parameters, it outperforms several significantly larger models. The preprint is now available on **arXiv** <img class="news-icon" src="/images/icon-arxiv.png" alt="arXiv">.
+- *2026.01* ⭐ Participated in the core development of Baidu's **ERNIE 5.0 (文心一言)** <img class="news-icon" src="/images/icon-ernie.png" alt="ERNIE"> and was listed as a contributor in the official technical report.
+- *2025.12* 🎊 Awarded the **National Scholarship (研究生国家奖学金)** during my master’s studies.
+- *2025.12* 🎊 Academic **Scholarship** during my master’s studies **(研究生学业奖学金)**.
+- *2025.08* 💼 Received an official offer from the **Baidu ERNIE Team (文心一言)** <img class="news-icon" src="/images/icon-ernie.png" alt="ERNIE">.
+- *2025.02* 💼 Joined the **Baidu ERNIE Foundation Model Team (文心一言)** <img class="news-icon" src="/images/icon-ernie.png" alt="ERNIE"> as a Large Model Algorithm Intern.
+- *2024.12* 🎉 Our paper **MS<sup>2</sup>KU-VTTS** was accepted by **ICASSP 2025** <img class="news-icon" src="/images/icon-icassp-2025.png" alt="ICASSP 2025">.
+- *2024.12* 🎉 Our paper **M<sup>2</sup>SE-VTTS** was accepted by **AAAI 2025** <img class="news-icon" src="/images/icon-aaai-2025.png" alt="AAAI 2025">.
+- *2023.12* 🎊 Academic **Scholarship** during my master’s studies **(研究生学业奖学金)**.
 </div>
 
 # 📝 Publications
 
 <div class="pub-filter-container">
-  <input type="text" id="pub-search" class="pub-search-input" placeholder="Filter publications by keyword, venue, or author..." autocomplete="off">
+  <input type="text" id="pub-search" class="pub-search-input" placeholder="Search papers by keyword, venue, or author..." autocomplete="off">
   <span class="pub-search-count"></span>
+  <button type="button" class="pub-search-clear" aria-label="Clear search">&times;</button>
 </div>
 
 ### Representative Work
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/eureka-audio.png' alt="Eureka-Audio" width="1214" height="472" loading="lazy"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/eureka-audio.png' title='Eureka-Audio'><img src='/images/eureka-audio.png' alt="Eureka-Audio" width="1214" height="472" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="paper-venue"><span class="pub-badge">Technical Report</span></div>
 
 [Eureka-Audio: Triggering Audio Intelligence in Compact Language Models](https://arxiv.org/abs/2602.13954)
 
 Dan Zhang\*, Yishu Lei\*, Jing Hu\*, **Shuwei He**\*, Songhe Deng, Xianlong Luo, Danxiang Zhu, Shikun Feng, Rui Liu, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang (\* Equal Contribution / \* 共同一作)
 
-[**Project**](https://github.com/Alittleegg/Eureka-Audio) <i class="fab fa-github"></i>
+<div class="pub-links">
+  <a class="pub-btn" href="https://arxiv.org/abs/2602.13954"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
+  <a class="pub-btn" href="https://github.com/Alittleegg/Eureka-Audio"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+</div>
+
 - This paper introduces Eureka-Audio, a compact 1.7-billion-parameter audio language model that utilizes a sparsely activated Mixture-of-Experts adapter and a novel data synthesis pipeline called DataFlux to achieve competitive audio understanding and significantly faster inference speeds compared to much larger baseline models.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Findings of ACL 2026</div><img src='images/moe-adapter.png' alt="MoE Adapter" width="2700" height="1730" loading="lazy"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/moe-adapter.png' title='MoE Adapter'><img src='/images/moe-adapter.png' alt="MoE Adapter" width="2700" height="1730" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="paper-venue"><span class="pub-badge">Findings of ACL 2026</span></div>
 
 [MoE Adapter for Large Audio Language Models: Sparsity, Disentanglement, and Gradient-Conflict-Free](https://arxiv.org/abs/2601.02967)
 
 Yishu Lei\*, **Shuwei He**\*, Jing Hu, Dan Zhang, Xianlong Luo, Danxiang Zhu, Shikun Feng, Rui Liu, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang (\* Equal Contribution / \* 共同一作)
 
-[**Project**](https://github.com/Alittleegg/Eureka-Audio) <i class="fab fa-github"></i>
+<div class="pub-links">
+  <a class="pub-btn" href="https://arxiv.org/abs/2601.02967"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
+  <a class="pub-btn" href="https://github.com/Alittleegg/Eureka-Audio"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+</div>
+
 - This paper introduces the MoE-Adapter, a sparse Mixture-of-Experts architecture designed to mitigate gradient conflicts in Large Audio Language Models by dynamically routing heterogeneous acoustic inputs to specialized experts, effectively disentangling speech, music, and sound for superior cross-modal alignment.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2025</div><img src='images/m2se-vtts.png' alt="M2SE-VTTS" width="1760" height="678" loading="lazy"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/m2se-vtts.png' title='M2SE-VTTS'><img src='/images/m2se-vtts.png' alt="M2SE-VTTS" width="1760" height="678" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="paper-venue"><span class="pub-badge">AAAI 2025</span></div>
 
 [Multi-modal and Multi-scale Spatial Environment Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2412.11409)
 
 Rui Liu<sup>†</sup>, **Shuwei He**, Yifan Hu, Haizhou Li (<sup>†</sup> Corresponding Author / 通讯作者, **Shuwei He** is the first student author / **何树伟**为导师外学生一作)
 
-[**Project**](https://github.com/he-shuwei/M2SE-VTTS) <i class="fab fa-github"></i>
-- This paper introduces M$^2$SE-VTTS, an innovative multi-modal and multi-scale framework that integrates RGB and depth images with environment captions to effectively model local and global spatial contexts for synthesizing immersive reverberant speech.
+<div class="pub-links">
+  <a class="pub-btn" href="https://arxiv.org/abs/2412.11409"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
+  <a class="pub-btn" href="https://github.com/he-shuwei/M2SE-VTTS"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+</div>
+
+- This paper introduces M<sup>2</sup>SE-VTTS, an innovative multi-modal and multi-scale framework that integrates RGB and depth images with environment captions to effectively model local and global spatial contexts for synthesizing immersive reverberant speech.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2025</div><img src='images/ms2ku-vtts.png' alt="MS2KU-VTTS" width="1760" height="678" loading="lazy"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/ms2ku-vtts.png' title='MS2KU-VTTS'><img src='/images/ms2ku-vtts.png' alt="MS2KU-VTTS" width="2068" height="874" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
+<div class="paper-venue"><span class="pub-badge">ICASSP 2025</span></div>
 
 [Multi-Source Spatial Knowledge Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2410.14101)
 
 **Shuwei He** (First Author / 第一作者), Rui Liu
 
-[**Project**](https://github.com/he-shuwei/MS2KU-VTTS) <i class="fab fa-github"></i>
-- This paper introduces MS$^2$KU-VTTS, a novel framework that dynamically integrates multi-source spatial knowledge—such as RGB images, depth data, speaker positions, and semantic captions—to generate immersive, environment-matched reverberant speech.
+<div class="pub-links">
+  <a class="pub-btn" href="https://arxiv.org/abs/2410.14101"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
+  <a class="pub-btn" href="https://github.com/he-shuwei/MS2KU-VTTS"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+</div>
+
+- This paper introduces MS<sup>2</sup>KU-VTTS, a novel framework that dynamically integrates multi-source spatial knowledge—such as RGB images, depth data, speaker positions, and semantic captions—to generate immersive, environment-matched reverberant speech.
 </div>
 </div>
 
 ### More Publications
 
 <div class="pub-list" markdown="1">
-- <span class="pub-badge">Technical Report</span> [ERNIE 5.0 Technical Report](https://arxiv.org/abs/2602.04705), ERNIE Team, Baidu (**Shuwei He** as Core Contributor / **何树伟**为核心参与者)
-- <span class="pub-badge">Findings of ACL 2026</span> [CORD: Bridging the Audio-Text Reasoning Gap via Weighted On-policy Cross-modal Distillation](https://arxiv.org/abs/2601.16547), Jing Hu, Danxiang Zhu, Xianlong Luo, Dan Zhang, **Shuwei He**, Yishu Lei, Haitao Zheng, Shikun Feng, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang
-- <span class="pub-badge">arXiv 2026</span> [CodecCap: High-Fidelity Codec-Inspired Residual Modeling for Dense Video Captioning](https://arxiv.org/abs/2605.26967), Zihan Lin\*, Songhe Deng\*, **Shuwei He**\*, Danxiang Zhu, Dan Zhang, Yishu Lei, Xianlong Luo, Shikun Feng, Rui Liu (\* Equal Contribution / \* 共同一作)
-- <span class="pub-badge">ACM MM 2026</span> [Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis](https://arxiv.org/abs/2607.24430), Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
 - <span class="pub-badge">AAAI 2027</span> [Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697), Zhenqi Jia, Yuan Zhao, Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
+- <span class="pub-badge">ACM MM 2026</span> [Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis](https://arxiv.org/abs/2607.24430), Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
+- <span class="pub-badge">arXiv 2026</span> [CodecCap: High-Fidelity Codec-Inspired Residual Modeling for Dense Video Captioning](https://arxiv.org/abs/2605.26967), Zihan Lin\*, Songhe Deng\*, **Shuwei He**\*, Danxiang Zhu, Dan Zhang, Yishu Lei, Xianlong Luo, Shikun Feng, Rui Liu (\* Equal Contribution / \* 共同一作)
+- <span class="pub-badge">Findings of ACL 2026</span> [CORD: Bridging the Audio-Text Reasoning Gap via Weighted On-policy Cross-modal Distillation](https://arxiv.org/abs/2601.16547), Jing Hu, Danxiang Zhu, Xianlong Luo, Dan Zhang, **Shuwei He**, Yishu Lei, Haitao Zheng, Shikun Feng, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang
+- <span class="pub-badge">Technical Report</span> [ERNIE 5.0 Technical Report](https://arxiv.org/abs/2602.04705), ERNIE Team, Baidu (**Shuwei He** as Core Contributor / **何树伟**为核心参与者)
 </div>
 
 # 🎖 Honors and Awards
@@ -122,5 +142,5 @@ Rui Liu<sup>†</sup>, **Shuwei He**, Yifan Hu, Haizhou Li (<sup>†</sup> Corre
 
 # 💻 Internships
 <div class="timeline" markdown="1">
-- *2025.02 - 2026.01*, Algorithm Intern, [Baidu ERNIE Bot (文心一言)](https://yiyan.baidu.com/), China.
+- *2025.02 - 2026.01* Algorithm Intern, [Baidu ERNIE Bot (文心一言)](https://yiyan.baidu.com/), China.
 </div>

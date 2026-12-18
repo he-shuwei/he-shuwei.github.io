@@ -3,12 +3,12 @@
     "short_name": "Shuwei He",
     "icons": [
        {
-          "src": "/images/touxiang.jpg",
-          "sizes": "512x512",
-          "type": "image/jpeg"
+          "src": "/images/apple-touch-icon.png",
+          "sizes": "180x180",
+          "type": "image/png"
        }
     ],
     "theme_color": "#FFFFFF",
     "background_color": "#FFFFFF",
     "display": "standalone"
- }
+}

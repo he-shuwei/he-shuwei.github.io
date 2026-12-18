@@ -19,8 +19,12 @@
   &__inner-wrap {
     @include container;
     @include clearfix;
-    padding: .5em 2em;
+    padding: 0.35em 1em;
     font-family: $sans-serif-narrow;
+
+    @include breakpoint($medium) {
+      padding: 0.5em 2em;
+    }
 
     @include breakpoint($x-large) {
       max-width: $x-large;
@@ -49,6 +53,8 @@
 
   nav {
     flex: 1;
+    min-width: 0;
+    overflow: hidden;
   }
 }
 
@@ -75,11 +81,16 @@
   font-size: 1.1em;
   font-weight: 700;
   color: var(--color-text);
-  margin-right: 1.5em;
-  padding: 0.5rem 0;
+  margin-right: 0.75em;
+  padding: 0.4rem 0;
   white-space: nowrap;
   text-decoration: none;
   line-height: 1.5;
+
+  @include breakpoint($medium) {
+    margin-right: 1.5em;
+    padding: 0.5rem 0;
+  }
 
   &:hover {
     color: var(--color-primary);

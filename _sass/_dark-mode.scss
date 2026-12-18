@@ -65,6 +65,32 @@
   .author__urls {
     background: var(--color-card-bg);
     border-color: var(--color-border);
+    @include breakpoint($large) {
+      background: transparent;
+    }
+    a {
+      color: var(--color-text);
+      &:hover { color: var(--color-link); }
+    }
+  }
+
+  .social-icons {
+    .fa,
+    .fas,
+    .fab,
+    .ai,
+    .fa-github,
+    .fa-github-alt,
+    .fa-github-square {
+      color: var(--color-text);
+    }
+
+    .fa-map-marker {
+      color: var(--color-text-muted);
+    }
+  }
+
+  .author__urls_sm {
     a {
       color: var(--color-text);
       &:hover { color: var(--color-link); }
@@ -98,6 +124,21 @@
 
   // Images
   img { opacity: 0.92; }
+
+  .paper-box-image img {
+    opacity: 1;
+    filter: brightness(0.92) contrast(1.02);
+    border: 1px solid var(--color-border);
+  }
+
+  .pub-search-input {
+    color: var(--color-text);
+    &::placeholder { color: var(--color-text-muted); }
+  }
+
+  .page__content a.pub-btn {
+    border-color: rgba(88, 166, 255, 0.3);
+  }
 
   // Footer
   .page__footer {

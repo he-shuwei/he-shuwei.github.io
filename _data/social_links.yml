@@ -11,11 +11,11 @@
 - key: github
   url_prefix: "https://github.com/"
   icon: "fab fa-fw fa-github"
-  label: "Github"
+  label: "GitHub"
 
 - key: huggingface
   url_prefix: ""
-  icon: "fas fa-fw fa-smile"
+  icon: "fas fa-fw fa-robot"
   label: "Hugging Face"
 
 - key: openreview

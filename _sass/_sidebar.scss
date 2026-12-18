@@ -7,9 +7,6 @@
    ========================================================================== */
 
 .sidebar {
-  -webkit-transform: translate3d(0, 0 , 0);
-          transform: translate3d(0, 0 , 0);
-
   @include clearfix();
   margin-bottom: 1em;
 
@@ -69,21 +66,21 @@
    Author profile and links
    ========================================================================== */
 .profile_box{
-  @include breakpoint($large) {
-    display: block;
-  }
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-start;
   align-content: flex-start;
   align-items: center;
+  gap: 0.5em 0.9em;
+
+  @include breakpoint($large) {
+    display: block;
+  }
 }
 
 .author__avatar {
-  display: table-cell;
-  vertical-align: top;
+  flex: 0 0 75px;
   width: 75px;
-  // set width only, for non-square avatars
-  // height: 36px;
 
   @include breakpoint($large) {
     display: block;
@@ -92,14 +89,19 @@
   }
 
   img {
-    width: 100%;
-    max-width: 175px;
-    min-width: 75px;
-    height: auto;
+    width: 75px;
+    height: 75px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: 50% 80%;
     border-radius: 50%;
     border: 2px solid var(--color-primary);
 
     @include breakpoint($large) {
+      width: 100%;
+      max-width: 175px;
+      height: auto;
+      aspect-ratio: 1 / 1;
       padding: 4px;
       border: 3px solid transparent;
       background-image: linear-gradient(var(--color-bg), var(--color-bg)), var(--color-avatar-ring);
@@ -111,12 +113,9 @@
 }
 
 .author__content {
-  display: table-cell;
-  vertical-align: top;
-  padding-left: 10px;
-  min-width: 120px;
-  // padding-right: 25px;
-  line-height: 1;
+  flex: 1 1 140px;
+  min-width: 0;
+  line-height: 1.25;
 
   @include breakpoint($large) {
     display: block;
@@ -162,13 +161,9 @@
 
 .author__urls-wrapper {
   position: relative;
-  display: table-cell;
-  vertical-align: middle;
+  flex: 0 0 100%;
   font-family: $sans-serif;
   z-index: 10;
-  position: relative;
-  margin-left: auto;
-  cursor: pointer;
 
   li:last-child {
     a {
@@ -178,6 +173,7 @@
 
   @include breakpoint($large) {
     display: block;
+    flex: none;
   }
 
   button {
@@ -271,17 +267,32 @@
 }
 
 .author__urls_sm{
-  padding: .25em;
-  font-size: 1.75em;
-  display: block;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75em;
+  padding: 0.25em 0 0;
+  font-size: 1.35em;
   a {
-    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
     text-decoration: none;
+    transition: color 0.2s;
     &:hover {
-      text-decoration: underline;
+      color: var(--color-primary);
     }
   }
   @include breakpoint($large) {
     display: none;
   }
+}
+
+.social-icon-svg {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.18em;
+  fill: currentColor;
 }

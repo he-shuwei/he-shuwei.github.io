@@ -47,7 +47,7 @@ My research has been published in leading international conferences in artificia
 # 📝 Publications
 
 <div class="pub-filter-container">
-  <input type="text" id="pub-search" class="pub-search-input" placeholder="Search papers by keyword, venue, or author..." autocomplete="off">
+  <input type="text" id="pub-search" class="pub-search-input" placeholder="Filter by title, venue, or author..." autocomplete="off">
   <span class="pub-search-count"></span>
   <button type="button" class="pub-search-clear" aria-label="Clear search">&times;</button>
 </div>

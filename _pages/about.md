@@ -31,6 +31,7 @@ My research has been published in leading international conferences in artificia
 
 # 🔥 News
 <div class="news-scroll" markdown="1">
+- *2026.11*: &nbsp;🎉 Our paper **Janus-Talker** was accepted by **AAAI 2027**.
 - *2026.07*: &nbsp;🎉 Our paper **FacialTalker** was accepted by **ACM MM 2026**.
 - *2026.04*: &nbsp;🎉 Two papers (**MoE Adapter** and **CORD**) were accepted by **Findings of ACL 2026**.
 - *2026.02*: &nbsp;🚀 Open-sourced **Eureka-Audio**, a lightweight large audio understanding model. With only 1.7B parameters, it outperforms several significantly larger models. The preprint is now available on **arXiv** <img class="news-icon" src="images/icon-arxiv.png" alt="arXiv">.
@@ -108,6 +109,7 @@ Rui Liu<sup>†</sup>, **Shuwei He**, Yifan Hu, Haizhou Li (<sup>†</sup> Corre
 - <span class="pub-badge">Findings of ACL 2026</span> [CORD: Bridging the Audio-Text Reasoning Gap via Weighted On-policy Cross-modal Distillation](https://arxiv.org/abs/2601.16547), Jing Hu, Danxiang Zhu, Xianlong Luo, Dan Zhang, **Shuwei He**, Yishu Lei, Haitao Zheng, Shikun Feng, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang
 - <span class="pub-badge">arXiv 2026</span> [CodecCap: High-Fidelity Codec-Inspired Residual Modeling for Dense Video Captioning](https://arxiv.org/abs/2605.26967), Zihan Lin\*, Songhe Deng\*, **Shuwei He**\*, Danxiang Zhu, Dan Zhang, Yishu Lei, Xianlong Luo, Shikun Feng, Rui Liu (\* Equal Contribution / \* 共同一作)
 - <span class="pub-badge">ACM MM 2026</span> [Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis](https://arxiv.org/abs/2607.24430), Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
+- <span class="pub-badge">AAAI 2027</span> [Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697), Zhenqi Jia, Yuan Zhao, Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
 </div>
 
 # 🎖 Honors and Awards

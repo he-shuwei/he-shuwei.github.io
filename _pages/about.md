@@ -12,18 +12,18 @@ redirect_from:
 
 <div class="about-intro" markdown="1">
 
-I am currently a Researcher at Baidu, where I contribute to the overall development of multimodal foundation models. If you are interested in academic collaboration, please feel free to contact me at shuwei_he@163.com.
+I am currently a Researcher at Baidu, focusing on **multimodal foundation models**, particularly **Large Audio Language Models (LALMs)**, **Vision-Language Models (VLMs)**, and **multimodal understanding**. My work spans cross-modal architecture design (such as sparse MoE alignment), multimodal data synthesis, and audio-visual reasoning. I am a core contributor to **ERNIE 5.0** and one of the lead authors of the open-source compact audio language model **Eureka-Audio**.
 
-I received my master's degree from [Inner Mongolia University (内蒙古大学)](https://www.imu.edu.cn/), under the supervision of [Prof. Rui Liu](https://ttslr.github.io/). In both academic research and project development, I have worked closely with [Dr. Haifeng Wang](https://haifengwang.net/) from Baidu and [Prof. Haizhou Li](https://www.colips.org/~eleliha/) from The Chinese University of Hong Kong, Shenzhen.
+I received my master's degree from [Inner Mongolia University (内蒙古大学)](https://www.imu.edu.cn/) under the supervision of [Prof. Rui Liu](https://ttslr.github.io/), and have collaborated closely with [Prof. Haizhou Li](https://www.colips.org/~eleliha/) (CUHK-Shenzhen). My research has been published at leading AI conferences including **ACL**, **AAAI**, **ACM MM**, and **ICASSP**, and my master's thesis was selected for the **2026 CIE Computer Society Master's Thesis Incentive Program** (2 selected nationwide). <a href='https://scholar.google.com/citations?user=nikCmlkAAAAJ'><i class="fas fa-graduation-cap"></i> Google Scholar</a>
 
-My research has been published in leading international conferences in artificial intelligence, including ACL, AAAI, and ACM MM, among others. I have also actively contributed to the development of the ERNIE 5.0 foundation model. <a href='https://scholar.google.com/citations?user=nikCmlkAAAAJ'><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+I am always open to research collaborations, technical exchanges, and exciting new opportunities—feel free to reach out at **shuwei_he@163.com**.
 
 </div>
 
 <div class="research-tags">
+  <span class="tag">Multimodal Foundation Model</span>
   <span class="tag">Large Audio Language Model</span>
   <span class="tag">Vision-Language Model</span>
-  <span class="tag">Text-to-Speech</span>
   <span class="tag">Multimodal Understanding</span>
 </div>
 

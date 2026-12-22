@@ -79,7 +79,7 @@ Yishu Lei\*, **Shuwei He**\*, Jing Hu, Dan Zhang, Xianlong Luo, Danxiang Zhu, Sh
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/ernie-5.0.png' title='ERNIE 5.0'><img src='/images/ernie-5.0.png' alt="ERNIE 5.0" width="955" height="379" loading="lazy"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/ernie-5.0.png' title='ERNIE 5.0'><img src='/images/ernie-5.0.png' alt="ERNIE 5.0" width="847" height="847" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="paper-venue"><span class="pub-badge">Technical Report</span></div>
 

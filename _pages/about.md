@@ -62,7 +62,7 @@ I am always open to research collaborations, technical exchanges, and exciting n
 
 [Eureka-Audio: Triggering Audio Intelligence in Compact Language Models](https://arxiv.org/abs/2602.13954)
 
-Dan Zhang\*, Yishu Lei\*, Jing Hu\*, **Shuwei He**\*, Songhe Deng, Xianlong Luo, Danxiang Zhu, Shikun Feng, Rui Liu, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang (\* Equal Contribution / \* 共同一作)
+Dan Zhang\*, Yishu Lei\*, Jing Hu\*, **Shuwei He**\*, Songhe Deng, Xianlong Luo, Danxiang Zhu, Shikun Feng, Rui Liu, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang
 
 <div class="pub-links">
   <a class="pub-btn" href="https://arxiv.org/abs/2602.13954"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
@@ -79,7 +79,7 @@ Dan Zhang\*, Yishu Lei\*, Jing Hu\*, **Shuwei He**\*, Songhe Deng, Xianlong Luo,
 
 [MoE Adapter for Large Audio Language Models: Sparsity, Disentanglement, and Gradient-Conflict-Free](https://arxiv.org/abs/2601.02967)
 
-Yishu Lei\*, **Shuwei He**\*, Jing Hu, Dan Zhang, Xianlong Luo, Danxiang Zhu, Shikun Feng, Rui Liu, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang (\* Equal Contribution / \* 共同一作)
+Yishu Lei\*, **Shuwei He**\*, Jing Hu, Dan Zhang, Xianlong Luo, Danxiang Zhu, Shikun Feng, Rui Liu, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang
 
 <div class="pub-links">
   <a class="pub-btn" href="https://arxiv.org/abs/2601.02967"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
@@ -96,7 +96,7 @@ Yishu Lei\*, **Shuwei He**\*, Jing Hu, Dan Zhang, Xianlong Luo, Danxiang Zhu, Sh
 
 [ERNIE 5.0 Technical Report](https://arxiv.org/abs/2602.04705)
 
-ERNIE Team, Baidu (**Shuwei He** as Core Contributor / **何树伟**为核心参与者)
+ERNIE Team, Baidu (**Shuwei He**, Core Contributor)
 
 <div class="pub-links">
   <a class="pub-btn" href="https://arxiv.org/abs/2602.04705"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
@@ -127,9 +127,9 @@ Jing Hu, Danxiang Zhu, Xianlong Luo, Dan Zhang, **Shuwei He**, Yishu Lei, Haitao
 <div class="pub-list" markdown="1">
 - <span class="pub-badge">AAAI 2027</span> [Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697), Zhenqi Jia, Yuan Zhao, Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
 - <span class="pub-badge">ACM MM 2026</span> [Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis](https://arxiv.org/abs/2607.24430), Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
-- <span class="pub-badge">arXiv 2026</span> [CodecCap: High-Fidelity Codec-Inspired Residual Modeling for Dense Video Captioning](https://arxiv.org/abs/2605.26967), Zihan Lin\*, Songhe Deng\*, **Shuwei He**\*, Danxiang Zhu, Dan Zhang, Yishu Lei, Xianlong Luo, Shikun Feng, Rui Liu (\* Equal Contribution / \* 共同一作)
-- <span class="pub-badge">AAAI 2025</span> [Multi-modal and Multi-scale Spatial Environment Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2412.11409), Rui Liu<sup>†</sup>, **Shuwei He**, Yifan Hu, Haizhou Li (<sup>†</sup> Corresponding Author / 通讯作者, **Shuwei He** is the first student author / **何树伟**为导师外学生一作) [[Code](https://github.com/he-shuwei/M2SE-VTTS)]
-- <span class="pub-badge">ICASSP 2025</span> [Multi-Source Spatial Knowledge Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2410.14101), **Shuwei He** (First Author / 第一作者), Rui Liu [[Code](https://github.com/he-shuwei/MS2KU-VTTS)]
+- <span class="pub-badge">arXiv 2026</span> [CodecCap: High-Fidelity Codec-Inspired Residual Modeling for Dense Video Captioning](https://arxiv.org/abs/2605.26967), Zihan Lin\*, Songhe Deng\*, **Shuwei He**\*, Danxiang Zhu, Dan Zhang, Yishu Lei, Xianlong Luo, Shikun Feng, Rui Liu
+- <span class="pub-badge">AAAI 2025</span> [Multi-modal and Multi-scale Spatial Environment Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2412.11409), Rui Liu, **Shuwei He**, Yifan Hu, Haizhou Li [[Code](https://github.com/he-shuwei/M2SE-VTTS)]
+- <span class="pub-badge">ICASSP 2025</span> [Multi-Source Spatial Knowledge Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2410.14101), **Shuwei He**, Rui Liu [[Code](https://github.com/he-shuwei/MS2KU-VTTS)]
 </div>
 
 # 🎖 Honors and Awards

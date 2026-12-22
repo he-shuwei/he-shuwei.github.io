@@ -14,7 +14,7 @@ redirect_from:
 
 I am currently a Researcher at Baidu, focusing on **multimodal foundation models**, particularly **Large Audio Language Models (LALMs)**, **Vision-Language Models (VLMs)**, and **multimodal understanding**. My work spans cross-modal architecture design (such as sparse MoE alignment), multimodal data synthesis, and audio-visual reasoning. I am a core contributor to **ERNIE 5.0** and one of the lead authors of the open-source compact audio language model **Eureka-Audio**.
 
-I received my master's degree from [Inner Mongolia University (内蒙古大学)](https://www.imu.edu.cn/) under the supervision of [Prof. Rui Liu](https://ttslr.github.io/), and have collaborated closely with [Prof. Haizhou Li](https://www.colips.org/~eleliha/) (CUHK-Shenzhen). My research has been published at leading AI conferences including **ACL**, **AAAI**, **ACM MM**, and **ICASSP**, and my master's thesis was selected for the **2026 CIE Computer Society Master's Thesis Incentive Program** (2 selected nationwide). <a href='https://scholar.google.com/citations?user=nikCmlkAAAAJ'><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+I received my master's degree from [Inner Mongolia University (内蒙古大学)](https://www.imu.edu.cn/) under the supervision of [Prof. Rui Liu](https://ttslr.github.io/), and have collaborated closely with [Prof. Haizhou Li](https://www.colips.org/~eleliha/) (CUHK-Shenzhen). My research has been published at leading AI conferences including **ACL**, **AAAI**, **ACM MM**, and **ICASSP**. <a href='https://scholar.google.com/citations?user=nikCmlkAAAAJ'><i class="fas fa-graduation-cap"></i> Google Scholar</a>
 
 I am always open to research collaborations, technical exchanges, and exciting new opportunities—feel free to reach out at **shuwei_he@163.com**.
 
@@ -30,20 +30,9 @@ I am always open to research collaborations, technical exchanges, and exciting n
 
 # 🔥 News
 <div class="news-scroll" markdown="1">
-- *2026.12* 🏆 My master's thesis was selected for the **2026 CIE Computer Society Master's Thesis Incentive Program (中国电子学会计算机分会硕士学位论文激励计划)** — one of only **2** master's theses selected nationwide ([Report](https://mp.weixin.qq.com/s/O9Sff6WC2DMjnH3EsruaBw)).
-- *2026.11* 🎉 Our paper **Janus-Talker** was accepted by **AAAI 2027**.
-- *2026.07* 💼 Joined **Baidu** as a full-time Researcher.
-- *2026.07* 🎉 Our paper **FacialTalker** was accepted by **ACM MM 2026**.
 - *2026.04* 🎉 Two papers (**MoE Adapter** and **CORD**) were accepted by **Findings of ACL 2026**.
 - *2026.02* 🚀 Open-sourced **Eureka-Audio**, a lightweight large audio understanding model. With only 1.7B parameters, it outperforms several significantly larger models. The preprint is now available on **arXiv** <img class="news-icon" src="/images/icon-arxiv.png" alt="arXiv">.
 - *2026.01* ⭐ Participated in the core development of Baidu's **ERNIE 5.0 (文心一言)** <img class="news-icon" src="/images/icon-ernie.png" alt="ERNIE"> and was listed as a contributor in the official technical report.
-- *2025.12* 🎊 Awarded the **National Scholarship (研究生国家奖学金)** during my master’s studies.
-- *2025.12* 🎊 Academic **Scholarship** during my master’s studies **(研究生学业奖学金)**.
-- *2025.08* 💼 Received an official offer from the **Baidu ERNIE Team (文心一言)** <img class="news-icon" src="/images/icon-ernie.png" alt="ERNIE">.
-- *2025.02* 💼 Joined the **Baidu ERNIE Foundation Model Team (文心一言)** <img class="news-icon" src="/images/icon-ernie.png" alt="ERNIE"> as a Large Model Algorithm Intern.
-- *2024.12* 🎉 Our paper **MS<sup>2</sup>KU-VTTS** was accepted by **ICASSP 2025** <img class="news-icon" src="/images/icon-icassp-2025.png" alt="ICASSP 2025">.
-- *2024.12* 🎉 Our paper **M<sup>2</sup>SE-VTTS** was accepted by **AAAI 2025** <img class="news-icon" src="/images/icon-aaai-2025.png" alt="AAAI 2025">.
-- *2023.12* 🎊 Academic **Scholarship** during my master’s studies **(研究生学业奖学金)**.
 </div>
 
 # 📝 Publications
@@ -134,7 +123,6 @@ Jing Hu, Danxiang Zhu, Xianlong Luo, Dan Zhang, **Shuwei He**, Yishu Lei, Haitao
 
 # 🎖 Honors and Awards
 <div class="timeline" markdown="1">
-- *2026.12* [CIE Computer Society Master's Thesis Incentive Program (中国电子学会计算机分会硕士学位论文激励计划)](https://mp.weixin.qq.com/s/O9Sff6WC2DMjnH3EsruaBw), 2 selected nationwide
 - *2025.12* National Scholarship for Graduate Students (研究生国家奖学金)
 - *2025.12* Academic Scholarship for Graduate Students (研究生学业奖学金)
 - *2023.12* Academic Scholarship for Graduate Students (研究生学业奖学金)

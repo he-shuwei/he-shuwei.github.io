@@ -90,37 +90,35 @@ Yishu Lei\*, **Shuwei He**\*, Jing Hu, Dan Zhang, Xianlong Luo, Danxiang Zhu, Sh
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/m2se-vtts.png' title='M2SE-VTTS'><img src='/images/m2se-vtts.png' alt="M2SE-VTTS" width="1760" height="678" loading="lazy"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/ernie-5.0.png' title='ERNIE 5.0'><img src='/images/ernie-5.0.png' alt="ERNIE 5.0" width="955" height="379" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
-<div class="paper-venue"><span class="pub-badge">AAAI 2025</span></div>
+<div class="paper-venue"><span class="pub-badge">Technical Report</span></div>
 
-[Multi-modal and Multi-scale Spatial Environment Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2412.11409)
+[ERNIE 5.0 Technical Report](https://arxiv.org/abs/2602.04705)
 
-Rui Liu<sup>†</sup>, **Shuwei He**, Yifan Hu, Haizhou Li (<sup>†</sup> Corresponding Author / 通讯作者, **Shuwei He** is the first student author / **何树伟**为导师外学生一作)
+ERNIE Team, Baidu (**Shuwei He** as Core Contributor / **何树伟**为核心参与者)
 
 <div class="pub-links">
-  <a class="pub-btn" href="https://arxiv.org/abs/2412.11409"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
-  <a class="pub-btn" href="https://github.com/he-shuwei/M2SE-VTTS"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+  <a class="pub-btn" href="https://arxiv.org/abs/2602.04705"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
 </div>
 
-- This paper introduces M<sup>2</sup>SE-VTTS, an innovative multi-modal and multi-scale framework that integrates RGB and depth images with environment captions to effectively model local and global spatial contexts for synthesizing immersive reverberant speech.
+- This report introduces ERNIE 5.0, a production-scale, trillion-parameter natively autoregressive foundation model for unified multimodal understanding and generation across text, image, video, and audio, built on an ultra-sparse modality-agnostic MoE architecture with elastic pre-training and scalable multimodal reinforcement learning.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/ms2ku-vtts.png' title='MS2KU-VTTS'><img src='/images/ms2ku-vtts.png' alt="MS2KU-VTTS" width="2068" height="874" loading="lazy"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/cord.png' title='CORD'><img src='/images/cord.png' alt="CORD" width="1824" height="750" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
-<div class="paper-venue"><span class="pub-badge">ICASSP 2025</span></div>
+<div class="paper-venue"><span class="pub-badge">Findings of ACL 2026</span></div>
 
-[Multi-Source Spatial Knowledge Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2410.14101)
+[CORD: Bridging the Audio-Text Reasoning Gap via Weighted On-policy Cross-modal Distillation](https://arxiv.org/abs/2601.16547)
 
-**Shuwei He** (First Author / 第一作者), Rui Liu
+Jing Hu, Danxiang Zhu, Xianlong Luo, Dan Zhang, **Shuwei He**, Yishu Lei, Haitao Zheng, Shikun Feng, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang
 
 <div class="pub-links">
-  <a class="pub-btn" href="https://arxiv.org/abs/2410.14101"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
-  <a class="pub-btn" href="https://github.com/he-shuwei/MS2KU-VTTS"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+  <a class="pub-btn" href="https://arxiv.org/abs/2601.16547"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
 </div>
 
-- This paper introduces MS<sup>2</sup>KU-VTTS, a novel framework that dynamically integrates multi-source spatial knowledge—such as RGB images, depth data, speaker positions, and semantic captions—to generate immersive, environment-matched reverberant speech.
+- This paper introduces CORD, an online cross-modal self-distillation framework for Large Audio Language Models that aligns audio-conditioned reasoning with internal text-modality reasoning via importance-weighted token-level reverse KL divergence and judge-guided GRPO sequence-level optimization.
 </div>
 </div>
 
@@ -130,8 +128,8 @@ Rui Liu<sup>†</sup>, **Shuwei He**, Yifan Hu, Haizhou Li (<sup>†</sup> Corre
 - <span class="pub-badge">AAAI 2027</span> [Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis](https://arxiv.org/abs/2612.09697), Zhenqi Jia, Yuan Zhao, Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
 - <span class="pub-badge">ACM MM 2026</span> [Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis](https://arxiv.org/abs/2607.24430), Yifan Hu, **Shuwei He**, Rui Liu, Haizhou Li
 - <span class="pub-badge">arXiv 2026</span> [CodecCap: High-Fidelity Codec-Inspired Residual Modeling for Dense Video Captioning](https://arxiv.org/abs/2605.26967), Zihan Lin\*, Songhe Deng\*, **Shuwei He**\*, Danxiang Zhu, Dan Zhang, Yishu Lei, Xianlong Luo, Shikun Feng, Rui Liu (\* Equal Contribution / \* 共同一作)
-- <span class="pub-badge">Findings of ACL 2026</span> [CORD: Bridging the Audio-Text Reasoning Gap via Weighted On-policy Cross-modal Distillation](https://arxiv.org/abs/2601.16547), Jing Hu, Danxiang Zhu, Xianlong Luo, Dan Zhang, **Shuwei He**, Yishu Lei, Haitao Zheng, Shikun Feng, Jingzhou He, Yu Sun, Hua Wu, Haifeng Wang
-- <span class="pub-badge">Technical Report</span> [ERNIE 5.0 Technical Report](https://arxiv.org/abs/2602.04705), ERNIE Team, Baidu (**Shuwei He** as Core Contributor / **何树伟**为核心参与者)
+- <span class="pub-badge">AAAI 2025</span> [Multi-modal and Multi-scale Spatial Environment Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2412.11409), Rui Liu<sup>†</sup>, **Shuwei He**, Yifan Hu, Haizhou Li (<sup>†</sup> Corresponding Author / 通讯作者, **Shuwei He** is the first student author / **何树伟**为导师外学生一作) [[Code](https://github.com/he-shuwei/M2SE-VTTS)]
+- <span class="pub-badge">ICASSP 2025</span> [Multi-Source Spatial Knowledge Understanding for Immersive Visual Text-to-Speech](https://arxiv.org/abs/2410.14101), **Shuwei He** (First Author / 第一作者), Rui Liu [[Code](https://github.com/he-shuwei/MS2KU-VTTS)]
 </div>
 
 # 🎖 Honors and Awards

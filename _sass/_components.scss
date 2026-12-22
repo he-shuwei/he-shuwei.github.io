@@ -33,14 +33,18 @@
             position: relative;
             width: 100%;
             max-width: 400px;
+            display: flex;
+            justify-content: center;
         }
 
         a.paper-zoom {
-            display: block;
+            display: inline-block;
+            max-width: 100%;
             cursor: zoom-in;
             border-radius: 8px;
             overflow: hidden;
             background-image: none;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 
             &:hover {
                 background-size: 0;
@@ -53,12 +57,12 @@
 
         img {
             display: block;
-            width: 100%;
-            max-width: 400px;
+            width: auto;
+            max-width: 100%;
             height: auto;
+            max-height: 290px;
             border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
-            object-fit: cover;
+            object-fit: contain;
             transition: transform 0.25s ease;
         }
     }
@@ -105,7 +109,7 @@
 
     @include breakpoint($medium) {
         .paper-box-image {
-            justify-content: left;
+            justify-content: center;
             min-width: 200px;
             max-width: 40%;
             margin-bottom: 0;

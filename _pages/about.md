@@ -45,7 +45,7 @@ I am always open to research collaborations, technical exchanges, and exciting n
 
 ### Representative Work
 
-<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/eureka-audio.png' title='Eureka-Audio'><img src='/images/eureka-audio.png' alt="Eureka-Audio" width="1214" height="472" loading="lazy"></a></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><a class='paper-zoom' href='/images/eureka-audio.png' title='Eureka-Audio'><img src='/images/eureka-audio.png' alt="Eureka-Audio" width="759" height="1133" loading="lazy"></a></div></div>
 <div class='paper-box-text' markdown="1">
 <div class="paper-venue"><span class="pub-badge">Technical Report</span></div>
 
